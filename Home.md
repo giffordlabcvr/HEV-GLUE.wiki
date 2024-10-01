@@ -9,7 +9,7 @@
 ### Key Features
 
 
-- **Comprehensive Database**: HEV-GLUE integrates genome feature definitions, reference genome sequences, multiple sequence alignments, and standardised metadata for all HEV lineages. 
+- **Comprehensive Database**: HEV-GLUE integrates genome feature definitions, reference genome sequences, multiple sequence alignments, and standardised metadata for all HEV genotypes and subtypes. 
 
 - **GLUE Framework Integration**: Built on the GLUE software framework, HEV-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of HEV.
 
