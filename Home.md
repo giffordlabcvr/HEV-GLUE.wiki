@@ -1,8 +1,8 @@
 ###  Welcome to the **HEV-GLUE** User Guide!
 
-**HEV-GLUE** is an open resource supporting comparative genomic analysis of hepatitis C virus (HEV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
+**HEV-GLUE** is an open resource supporting comparative genomic analysis of  **Hepatitis E virus (HEV)**, developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework.
 
-**Hepatitis E virus (HEV)** is a major cause of acute viral hepatitis worldwide, particularly in developing regions with poor sanitation. It belongs to the Hepeviridae family and is classified as a positive-sense, single-stranded RNA virus. HEV primarily affects the liver, leading to inflammation and impaired liver function, though in most cases the infection is self-limiting.
+**HEV** is a major cause of acute viral hepatitis worldwide, particularly in developing regions with poor sanitation. It belongs to the Hepeviridae family and is classified as a positive-sense, single-stranded RNA virus. HEV primarily affects the liver, leading to inflammation and impaired liver function, though in most cases the infection is self-limiting.
 
 **GLUE** is an open, integrated software toolkit designed for storing and interpreting sequence data. It supports the creation of bespoke **projects** that incorporate essential data items for comparative genomic analysis, such as sequences, multiple sequence alignments, genome feature annotations, and other associated data. Projects are loaded into the GLUE "engine," forming a **relational database** that [represents the semantic relationships between data items](https://github.com/giffordlabcvr/HEV-GLUE/wiki/Core-Schema). This foundation supports systematic comparative analyses and the development of sequence-based resources.
 
