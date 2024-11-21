@@ -7,6 +7,8 @@ GLUE is packaged into two Docker images:
 
 -   **[`cvrbioinformatics/gluetools`](https://hub.docker.com/repository/docker/cvrbioinformatics/gluetools/general)**: This image contains the GLUE engine software and third-party dependencies like RAxML and MAFFT. Containers based on this image are used for interactive GLUE sessions.
 
+* * * * *
+
 ## Steps to Install Docker-Based GLUE
 
 ### 1. Install Docker
@@ -67,6 +69,8 @@ Option load-save-path: /opt/gluetools/projects/exampleProject
 GLUE>
 ```
 
+* * * * *
+
 Hints & Tips
 ------------
 
@@ -80,6 +84,8 @@ OK
 ```
 
 This change reduces the amount of information displayed, making the console output more concise and easier to follow during regular usage.
+
+* * * * *
 
 ### Using a Custom Working Directory
 
@@ -110,6 +116,8 @@ Mode path: /
 Option load-save-path: /opt/hev
 ```
 
+* * * * *
+
 ### Using Host File System for Preferences and History
 
 To use `.gluerc` and `.glue_history` files from the host file system rather than the container file system, map your home directory using the `--volume` option in the `docker run` command:
@@ -119,6 +127,8 @@ To use `.gluerc` and `.glue_history` files from the host file system rather than
 ```
 
 This setup ensures that your GLUE console preferences and command history persist across sessions.
+
+* * * * *
 
 ###  What Happens When You Shut Down Your Computer?
 
