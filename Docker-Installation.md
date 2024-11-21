@@ -15,6 +15,7 @@ GLUE is packaged into two Docker images:
    
 Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
 
+* * * * *
 
 ### 2. Set Up the `gluetools-mysql` Container
 
