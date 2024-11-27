@@ -1,3 +1,5 @@
+# HEV-GLUE
+
 ## Overview & Installation
 
 1. **[Home](https://github.com/giffordlabcvr/HEV-GLUE/wiki)**
@@ -6,16 +8,21 @@
 4. **[[Docker Installation]]**
 4. **[[Native Installation]]**
 
-## GLUE Concepts
+* * * * *
 
-1. **[Project Data Model](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Core-Schema)**
-2. **[[Command Layer]]**
-3. **[[Schema Extensions]]**
-4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/HCV-GLUE/wiki/Alignment-Tree)**
-5. **[[Variations]]**
-6. **[[Scripting Layer]]**
+# The GLUE Framework
 
-## Reference
+## User Guide
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
+3. **[Modules](https://github.com/giffordlabcvr/gluetools/wiki/Modules)**
+4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
+5. **[Variations](https://github.com/giffordlabcvr/gluetools/wiki/Variations)**
+6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
+7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
+
+## Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
